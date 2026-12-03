@@ -1,19 +1,50 @@
-# Asset inventory — Lite 0.1.1
+# Asset inventory — Lite 0.2.0
 
-All artwork below is original project artwork, 16x16 RGBA PNG:
-- textures/blocks/stone.png
-- textures/blocks/dirt.png
-- textures/blocks/grass_top.png
-- textures/blocks/grass_side.png
-- textures/blocks/cobblestone.png
-- textures/blocks/sand.png
-- textures/blocks/gravel.png
-- textures/blocks/planks_oak.png
-- textures/blocks/planks_spruce.png
-- textures/blocks/leaves_oak.png
-- textures/blocks/leaves_spruce.png
+All terrain files listed below are original 16x16 RGBA PNG artwork created for this pack. Names and referenced paths were checked against Mojang's public Bedrock sample terrain catalog; this moving sample branch is a reference, not proof for every retail client build.
 
-Root artwork:
-- pack_icon.png — original 64x64 RGBA PNG
+## Base terrain
+- stone.png
+- dirt.png
+- grass_top.png
+- grass_side.png
+- cobblestone.png
+- sand.png
+- gravel.png
+- planks_oak.png
+- planks_spruce.png
+- leaves_oak.png
+- leaves_spruce.png
 
-No vanilla PNGs are redistributed. These are overrides for existing Bedrock texture paths, not new block definitions. The resource-pack terrain catalog is used as a naming/path reference; exact target-client behavior remains to be tested.
+## Stone variants
+- stone_granite.png
+- stone_granite_smooth.png
+- stone_diorite.png
+- stone_diorite_smooth.png
+- stone_andesite.png
+- stone_andesite_smooth.png
+- stonebrick.png
+- stonebrick_mossy.png
+- stonebrick_cracked.png
+- stonebrick_carved.png
+- brick.png
+- bedrock.png
+- obsidian.png
+- clay.png
+- nether_brick.png
+
+## Ores
+- coal_ore.png
+- iron_ore.png
+- gold_ore.png
+- lapis_ore.png
+- diamond_ore.png
+- redstone_ore.png
+- emerald_ore.png
+- quartz_ore.png
+
+## Sandstone faces
+- sandstone_top.png
+- sandstone_bottom.png
+- sandstone_normal.png
+
+Total: 37 terrain texture files. Root icon: pack_icon.png (64x64 RGBA PNG). No vanilla PNG images are redistributed. Some texture paths may be used by more than one block face/variant in the vanilla catalog.
