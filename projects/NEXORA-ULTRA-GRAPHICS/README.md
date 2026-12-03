@@ -1,30 +1,36 @@
 # NEXORA ULTRA GRAPHICS
 
-Performance-first visual overhaul resource pack for Minecraft Bedrock Edition.
+Original-art visual overhaul for Minecraft Bedrock Edition. This repository preserves the original ForgeCraft Studio project and keeps the pack in its own project folder.
 
-## Target device and version
-- Initial target: Bedrock 1.26.66.1
-- Primary performance target: Samsung Galaxy M13 / Exynos 850 / 4 GB physical RAM
-- Rendering path: vanilla RenderDragon-compatible resource-pack assets
-- PBR / RTX / custom shader dependency: excluded
+## Current build: Lite 0.1.1 — preview
 
-## Status
-**Phase 0 — project scaffold.** The manifest and technical specification are present. Texture atlases and final artwork have not yet been authored or tested in-game. This folder is not yet an installable finished pack.
+The first usable resource-pack prototype is packaged at:
+`dist/NEXORA_ULTRA_GRAPHICS_Lite_0.1.1.mcpack`
 
-## Planned visual scope
-- Terrain and block textures: cohesive, detailed, natural material language.
-- Foliage: richer leaf and plant textures without excessive alpha overdraw.
-- Items and equipment: consistent icon and item texture redesign.
-- Environment: supported sky, water, particles, and UI assets where Bedrock permits.
-- Dimensions: Nether and End palettes, tested independently.
-- Two profiles: Balanced and Lite, with Lite prioritizing memory and frame-time stability.
+The editable pack source is in `NEXORA_ULTRA_GRAPHICS/`.
 
-## Compatibility principles
-- Keep vanilla gameplay and controls intact.
-- Prefer resource-pack-only changes for server use.
-- Do not include behavior scripts or experimental toggles unless separately justified.
-- No PBR texture sets, ray tracing, or shader claims.
-- Do not redistribute extracted proprietary vanilla textures. Create original artwork or use properly licensed assets.
+### Included original 16x16 terrain textures
+- Stone, dirt, grass top and grass side
+- Cobblestone, sand and gravel
+- Oak and spruce planks
+- Oak and spruce leaves
 
-## Validation
-A release requires JSON validation, atlas/name verification, missing-texture checks, import testing on 1.26.66.1, and a sustained low-end-device performance pass.
+An original 64x64 `pack_icon.png` is included. Texture art was authored for this project; no vanilla texture images were copied.
+
+## Technical profile
+
+- Resource Pack only; no Behavior Pack or scripts
+- `manifest.json` format version 2; module/header versions are `[0, 1, 1]`
+- Conservative `min_engine_version` floor: `[1, 21, 0]`; this is not a claim that the displayed build string `1.26.66.1` is the engine version
+- 16x16 terrain PNGs to keep the initial texture set compact
+- No PBR maps, deferred materials, RTX dependency, custom shader code, or experimental toggles
+
+Texture identifiers and paths were cross-checked against Mojang's public Bedrock sample resource-pack terrain catalog. The sample repository tracks a moving main branch, so exact-client compatibility still requires testing.
+
+## Status and limits
+
+**Built and locally validated as an archive:** the ZIP structure, root manifest JSON, unique pack/module UUIDs, PNG format, and texture dimensions were checked.
+
+**Not yet tested in Minecraft:** import, texture resolution on the installed client, global/world activation, Fancy/Simple graphics, multiplayer distribution, and sustained performance on the Samsung Galaxy M13 remain unverified.
+
+This is the Lite terrain foundation, not yet a full overhaul of every block, item, entity, UI element, sky, or water effect. Do not describe it as a stable or fully compatible release until the on-device validation checklist is complete.
