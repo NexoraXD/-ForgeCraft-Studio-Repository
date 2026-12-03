@@ -1,0 +1,14 @@
+{
+  "name": "@forgecraft/bedrock-geometry-validator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Framework-independent validation for Minecraft Bedrock geometry JSON.",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
