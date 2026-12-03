@@ -1,0 +1,23 @@
+name: Geometry validator tests
+
+on:
+  push:
+    paths:
+      - "packages/bedrock-geometry-validator/**"
+      - ".github/workflows/geometry-validator.yml"
+  pull_request:
+    paths:
+      - "packages/bedrock-geometry-validator/**"
+      - ".github/workflows/geometry-validator.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run validator tests
+        working-directory: packages/bedrock-geometry-validator
+        run: npm test
