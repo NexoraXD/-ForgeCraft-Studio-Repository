@@ -44,4 +44,11 @@ Assignees: `unassigned`, `chatgpt`, `claude`, `manus`, `human`.
 
 ## Current deployment status
 
-Source scaffold only. No Supabase schema or Edge Function has been deployed yet. The existing Supabase project was observed as inactive; restore it only after confirming the project is still wanted and checking its plan/usage.
+- Database migration applied successfully to Supabase project `CraftVerse`.
+- Tables `public.bridge_tasks` and `public.bridge_task_events` verified with RLS enabled.
+- Edge Function `mcp` deployed and ACTIVE.
+- Endpoint: `https://ygzkwbglcnewhydjahvh.supabase.co/functions/v1/mcp`
+- **Final activation step:** set the `MCP_BEARER_TOKEN` secret in Supabase Edge Function secrets. The endpoint intentionally returns HTTP 401 until this private secret is set and a matching Bearer token is supplied.
+- Supabase automatically provides `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` to Edge Functions; do not copy those values into source files or expose them to clients.
+
+This deployment uses the existing Free-plan project. No new Supabase project or paid branch was created.
