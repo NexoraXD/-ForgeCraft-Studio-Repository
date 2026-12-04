@@ -1,0 +1,4 @@
+# Supabase project configuration for NEXORA AI Bridge.
+# The MCP function verifies its own bearer token in code.
+[functions.mcp]
+verify_jwt = false
