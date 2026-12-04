@@ -4,7 +4,7 @@ This guide applies after the `mcp` Edge Function is deployed and the private bea
 
 ## Claude remote connector
 
-1. In Supabase Dashboard, open **Project Settings → Edge Functions → Secrets** for project `CraftVerse` and add `MCP_BEARER_TOKEN` with a long random value. Keep it private. Do not send it in this chat or commit it to GitHub. Supabase provides `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` automatically to Edge Functions.
+1. Open [Edge Function Secrets for CraftVerse](https://supabase.com/dashboard/project/ygzkwbglcnewhydjahvh/functions/secrets). Add one secret named `MCP_BEARER_TOKEN` with a long random value you generate privately. Keep it private: do not send it in this chat or commit it to GitHub. Supabase injects `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` into Edge Functions automatically.
 2. Open Claude and go to **Settings → Connectors** (the exact menu label may vary).
 3. Choose **Add custom connector**.
 4. Name it `NEXORA AI Bridge`.
